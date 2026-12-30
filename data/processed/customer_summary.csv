@@ -1,0 +1,4 @@
+contract,total_customers,average_monthly_charges,churned_customers
+Month-to-month,3875,66.39849032258064,1655
+One year,1473,65.04860828241684,166
+Two year,1695,60.770412979351036,48

@@ -226,3 +226,47 @@ Internship: ApexPlanet Software Pvt. Ltd.
 
 Task: Task 1 – Foundational Setup \& Exploratory Data Analysis (EDA)
 
+Task 2: SQL & Data Extraction
+
+Objective
+
+Master SQL queries for data extraction, transformation, aggregation, and Python database integration.
+
+Tools & Technologies
+
+- Python
+- SQLite
+- SQL
+- Pandas
+- Jupyter Notebook
+
+Work Completed
+
+- Created an SQLite database and imported 7,043 customer records.
+- Practised SELECT, WHERE, ORDER BY, LIMIT, GROUP BY and HAVING.
+- Implemented INNER JOIN and LEFT JOIN.
+- Practised subqueries and Common Table Expressions (CTEs).
+- Used window functions: ROW_NUMBER, RANK, LAG and LEAD.
+- Created SQL views and indexes.
+- Analysed query execution using EXPLAIN QUERY PLAN.
+- Connected Python to SQLite using sqlite3.
+- Executed SQL queries using Pandas.
+- Implemented parameterized queries to prevent SQL injection.
+- Created reusable database connection utilities.
+- Automated customer summary extraction into CSV.
+
+Project Files
+
+- "sql/task2_customer_analysis.sql"
+- "scripts/db_utils.py"
+- "scripts/extract_customer_summary.py"
+- "notebooks/04_SQL_and_Data_Extraction.ipynb"
+- "data/processed/customer_summary.csv"
+
+Dataset
+
+IBM Telco Customer Churn dataset containing 7,043 customer records and 21 columns.
+
+Outcome
+
+Successfully performed SQL-based customer analysis and integrated Python with SQLite for automated data extraction.
